@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Image Gallery Challenge</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .gallery-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 15px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            /* คุณต้องเพิ่ม CSS สำหรับ Grid/Flexbox ที่นี่ */
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+
+        }
+
+        .gallery-item {
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            text-align: center;
+            background-color: #fff;
+            /* คุณต้องเพิ่ม CSS สำหรับ animation/hover effect ที่นี่ */
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+       }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 200px; /* กำหนดความสูงเพื่อให้รูปภาพมีขนาดเท่ากัน */
+            object-fit: cover; /* ทำให้รูปภาพครอบคลุมพื้นที่โดยไม่บิดเบี้ยว */
+            display: block;
+        }
+
+        .gallery-item-title {
+            padding: 15px 10px;
+            font-weight: bold;
+            color: #555;
+        }
+
+       /* Tablet (>= 768px): 2 คอลัมน์ */
+@media (min-width: 768px) {
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Desktop (>= 1024px): 4 คอลัมน์ */
+@media (min-width: 1024px) {
+    .gallery-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+    </style>
+</head>
+<body>
+    <h1>แกลเลอรีผลงาน</h1>
+    <div class="gallery-container">
+        <div class="gallery-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRqYnmw1k3_uNcqyxLcjZj_Lq1M59wiV9qbw&s" alt="Project 1">
+            <div class="gallery-item-title">โครงการที่ 1: การออกแบบเว็บไซต์</div>
+        </div>
+        <div class="gallery-item">
+            <img src="https://manaosoftware.com/wp-content/uploads/2023/11/mobile-app-screen-mobile.jpg" alt="Project 2">
+            <div class="gallery-item-title">โครงการที่ 2: แอปพลิเคชันมือถือ</div>
+        </div>
+        <div class="gallery-item">
+            <img src="https://scbtechx.io/wp-content/uploads/2023/09/SCB-TechX-SEO-AUG-C01-2.jpg" alt="Project 3">
+            <div class="gallery-item-title">โครงการที่ 3: ระบบจัดการข้อมูล</div>
+        </div>
+        <div class="gallery-item">
+            <img src="https://positioningmag.com/wp-content/uploads/2021/02/13483624697998.jpg" alt="Project 4">
+            <div class="gallery-item-title">โครงการที่ 4: แคมเปญการตลาดดิจิทัล</div>
+        </div>
+        <div class="gallery-item">
+            <img src="https://sennalabs.s3.ap-southeast-1.amazonaws.com/blogs/image%28270%29_1745900283142.png" alt="Project 5">
+            <div class="gallery-item-title">โครงการที่ 5: การสร้าง UI/UX</div>
+        </div>
+        <div class="gallery-item">
+            <img src="https://storage.googleapis.com/fastwork-static/40fb19e3-4a5c-4e56-9e16-ebcafad2a5c1.jpg" alt="Project 6">
+            <div class="gallery-item-title">โครงการที่ 6: พัฒนาเกมขนาดเล็ก</div>
+        </div>
+    </div>
+</body>
+</html>
